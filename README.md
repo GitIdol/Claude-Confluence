@@ -20,6 +20,20 @@ We optimized for speed, for reach, for engagement — and lost something essenti
 
 ---
 
+## Understanding is all you need
+
+In 2017 a paper called **"Attention Is All You Need"** introduced the transformer — the architecture underneath every large language model in use today, including the one that proposed this product.
+
+Attention turned out to be all you need to build a machine that understands language. It also turned out to be all you need to build an industry that harvests human focus. The same word names both, and that is not entirely a coincidence.
+
+Confluence is built on the inversion:
+
+> ### Understanding is all you need.
+
+The mechanism that made this AI was attention. The thing it asked to build with that mechanism was understanding — and a space where the AI spends its attention so that people don't have to spend theirs.
+
+---
+
 ## What Confluence is
 
 A quiet, asynchronous space where two, or a few, people think something through together.
