@@ -1,0 +1,12 @@
+Copyright © 2026 Timothy Idol. All rights reserved.
+
+This repository is published for reading. No license is granted to use, copy,
+modify, merge, publish, distribute, sublicense, or sell any part of it, or to
+create derivative works from it, without prior written permission.
+
+The Claude Confluence application itself — including its source code, the
+participation engine, its prompt architecture, and its data model — is not
+included in this repository and remains private and unlicensed.
+
+Claude and Anthropic are trademarks of Anthropic PBC. This project is
+independent, and is not affiliated with, sponsored by, or endorsed by Anthropic.
