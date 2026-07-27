@@ -445,11 +445,22 @@ thought).
   screen-reader friendliness (*"Inclusive, not exclusive… Understanding is for everyone"*).
   **That claim has never been audited.** Listed here because an unverified accessibility
   claim is exactly the kind of thing this project doesn't get to make.
-- **Mobile.** ⚠️ Stated accurately: **the app is desktop-only — no mobile layout exists.**
-  Deliberately deferred for the POC. **Two separate bars, and only the first is urgent:**
-  (a) it must not visibly *break* for someone who happens to open the link on a phone —
-  graceful degradation, flagged as polish back in the POC discussion and never verified;
-  (b) a real responsive layout, which is its own dedicated build.
+- **Mobile.** ✅ **Bar (a) verified and closed; bar (b) still open.** Measured against
+  production, and the answer is more precise than "desktop-only": the **reading surfaces are
+  fine** — the front door, the origin story and the demo's introduction all render cleanly on
+  a phone. The **app shell breaks**: a fixed sidebar plus the content pane's own minimum puts
+  the frame's floor at roughly 546px, and because the shell doesn't scroll horizontally the
+  clipped content is **unreachable** — clean at 600px, badly clipped at 500px. The sting was
+  the sequence: "View the demo" is the primary call to action on a login page that works
+  beautifully on a phone, and it led straight into the broken surface.
+  **We shipped the calm boundary rather than a broken layout** — below 600px the shell is
+  replaced by a notice that names the limit and hands over the two surfaces that do work.
+  ⚠️ **Deliberately not device detection.** No user-agent sniffing (iPadOS reports itself as a
+  Mac; that list needs maintaining forever) — a CSS media query on the *measured constraint*,
+  which lands where you'd want anyway: phones in portrait see it, tablets and phones in
+  landscape don't. CSS-gated rather than JS-gated, so it's correct on first paint instead of
+  flashing the broken layout first.
+  **(b) a real responsive layout is still its own dedicated build.**
 - **"Recently touched" sort for Reflections** — a true last-touched order (created *or*
   explored *or* promoted), distinct from today's created-only "Newest first."
 - **True custom titles for reflections** — currently derived from the first line.
