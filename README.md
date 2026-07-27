@@ -155,8 +155,10 @@ It was built by one person holding the vision and architecture, with Claude writ
 
 - **[How It Began](docs/ORIGIN.md)** — the origin, including the two answers that came before the honest one
 - **[Measurable Restraint](docs/MEASURABLE-RESTRAINT.md)** — what gets recorded when an AI decides *not* to speak
+- **[The Second Axis](docs/THE-SECOND-AXIS.md)** — how you would measure whether that restraint actually helped: specified in full, deliberately unbuilt, and designed so it can't be gamed
 - **[Design Principles](docs/DESIGN-PRINCIPLES.md)** — the rules that don't bend, and what each one cost
 - **[Architecture](docs/ARCHITECTURE.md)** — how it's built, and why privacy is structural rather than promised
+- **[Roadmap](docs/ROADMAP.md)** — what's designed and unbuilt, what was refused and why, and four gaps stated plainly
 
 ---
 

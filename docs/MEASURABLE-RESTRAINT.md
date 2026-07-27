@@ -84,6 +84,8 @@ So the honest claim is precisely this: **the restraint half is instrumented — 
 
 Stating that plainly costs nothing and is worth more than the chart would be.
 
+**The missing half now has a full design** — how to score whether an intervention helped without accidentally building an engagement metric, why silence has to be scoreable for restraint to mean anything, and the five research-grounded dimensions it would use. It is specified and deliberately not built, because the dataset is too young for the output to mean anything yet. See **[The Second Axis](THE-SECOND-AXIS.md)**.
+
 ---
 
 ## Why this is a research instrument, not just a feature
